@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#263b2b">
+  <title>For My Favorite Human ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">little things, big love <span>✿</span></a>
+    <button class="music-btn" id="musicToggle" type="button" aria-label="Putar musik">
+      <span class="music-icon">♫</span><span id="musicLabel">music on</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-leaf leaf-one">✿</div><div class="hero-leaf leaf-two">❋</div>
+      <p class="eyebrow">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+      <h1>For my <em>favorite</em><br>human.</h1>
+      <p class="hero-copy">A tiny corner of the internet, made with lots of love — just for you, Mom.</p>
+      <button class="primary-btn" id="openCard">Open your surprise <span>↗</span></button>
+      <div class="scroll-note">SCROLL A LITTLE · THERE'S LOVE INSIDE</div>
+    </section>
+
+    <section class="section greeting-section" id="greeting">
+      <div class="section-kicker">01 / THE GREETING CARD</div>
+      <h2>Happy Mother's Day<span class="green-dot">.</span></h2>
+      <p class="section-intro">A little piece of my heart, turned into a card.</p>
+      <div class="poster-wrap">
+        <span class="tape tape-left"></span><span class="tape tape-right"></span>
+        <img src="assets/mothers-day-poster.webp" alt="Poster Happy Mother's Day berisi kolase foto bersama ibu" class="poster">
+        <div class="poster-caption">made with love, just for you ♡</div>
+      </div>
+      <button class="text-btn" id="toLetter">okay, now read this →</button>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-kicker">02 / A NOTE FROM ME</div>
+      <div class="letter-card">
+        <div class="letter-top"><span>dear, mom</span><span>♡ ♡ ♡</span></div>
+        <h2>To the one who<br><em>means the world.</em></h2>
+        <div class="letter-body">
+          <p>Ma, happy Mother's Day! 💚</p>
+          <p>Makasih ya sudah selalu ada, sudah sabar menghadapi segala tingkahku, dan sudah memberikan banyak hal yang kadang nggak sempat aku ucapkan satu per satu.</p>
+          <p>Aku mungkin nggak selalu pandai menunjukkan rasa sayang atau mengatakannya secara langsung. Tapi aku harap Mama tahu kalau kehadiran Mama berarti banget buat aku.</p>
+          <p>Semoga Mama selalu diberi kesehatan, kebahagiaan, dan banyak alasan untuk tersenyum. Jangan lupa bahagia juga, Ma. Mama deserve all the good things in this world.</p>
+          <p class="letter-end">Love you always, Ma. <span>♡</span></p>
+        </div>
+        <div class="letter-footer">a hug in the form of words · xoxo</div>
+      </div>
+      <button class="text-btn" id="toVideo">one more thing… there's a video! →</button>
+    </section>
+
+    <section class="section video-section" id="video">
+      <div class="section-kicker">03 / LITTLE MOMENTS, BIG MEMORIES</div>
+      <h2>Our tiny <em>time capsule.</em></h2>
+      <p class="section-intro">Some moments deserve to be replayed. Press play, Ma! ♡</p>
+      <div class="video-frame">
+        <video id="momVideo" controls playsinline preload="metadata" poster="assets/mothers-day-poster.webp">
+          <source src="assets/videos/mom-video.mp4" type="video/mp4">
+          Browser kamu belum mendukung video.
+        </video>
+      </div>
+      <p class="video-note">a little reminder that my favorite memories have you in them.</p>
+      <div class="end-note">That's all for now, Mom.<br><span>Thank you for being you. I love you endlessly. ♡</span></div>
+      <button class="text-btn" id="backTop">back to the beginning ↑</button>
+    </section>
+  </main>
+
+  <footer>made with ♡ and a little bit of internet magic</footer>
+  <audio id="bgMusic" loop>
+    <source src="assets/music/background.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
